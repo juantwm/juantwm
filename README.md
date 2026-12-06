@@ -65,9 +65,4 @@ Desarrollador **Full-Stack** y estudiante de **3er año de Ingeniería en Sistem
 
 ---
 
-### Actividad en GitHub
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=juantwm&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juantwm&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
