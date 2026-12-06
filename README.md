@@ -59,9 +59,9 @@ Desarrollador **Full-Stack** y estudiante de **3er año de Ingeniería en Sistem
 
 | Proyecto | Descripción | Stack Principal | Estado |
 | :--- | :--- | :--- | :---: |
-| **Laboratorio Diésel** | Plataforma integral de catálogo e-commerce y panel administrativo para taller técnico. | React, Node.js, Cloudinary | En desarrollo |
-| **Sr. Arepa** | *Interactive Digital Menu* optimizado para UX móvil con carrito integrado a WhatsApp. | React, Tailwind CSS | Producción / Demo |
-| **Portal Web Inmobiliario** | Sistema de gestión de propiedades y catálogo con filtros multicriterio y documentación SRS. | Node.js, Express, TypeScript, SQLite, EJS | Beta |
+| **Laboratorio Diésel** | Plataforma integral de catálogo e-commerce y panel administrativo para taller técnico. | React, Node.js, Cloudinary | PROYECTO TERMINADO |
+| **Sr. Arepa** | *Interactive Digital Menu* optimizado para UX móvil con carrito integrado a WhatsApp. | React, Tailwind CSS | Producción |
+| **Portal Web Inmobiliario** | Sistema de gestión de propiedades y catálogo con filtros multicriterio y documentación SRS. | Node.js, Express, TypeScript, SQLite, EJS | En producción |
 
 ---
 
